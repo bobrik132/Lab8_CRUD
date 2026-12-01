@@ -161,7 +161,7 @@
             this.buttonExport.Name = "buttonExport";
             this.buttonExport.Size = new System.Drawing.Size(110, 30);
             this.buttonExport.TabIndex = 1;
-            this.buttonExport.Text = "Экспорт CSV";
+            this.buttonExport.Text = "Экспоорт CSV";
             this.buttonExport.Click += new System.EventHandler(this.buttonExport_Click);
             // 
             // labelStatus
