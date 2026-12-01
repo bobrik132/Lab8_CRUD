@@ -206,5 +206,10 @@ namespace Lab8_CRUD
                 MessageBox.Show("Файл сохранён:\n" + dialog.FileName);
             }
         }
+
+        private void lblName_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
